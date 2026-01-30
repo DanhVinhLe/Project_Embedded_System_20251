@@ -1,4 +1,4 @@
-# Project môn Hệ Nhúng IT4210 - Nhóm VTA
+# Project môn Hệ Nhúng IT4210  -  Nhóm VTA
 
 ## 1. Phân chia công việc
 
